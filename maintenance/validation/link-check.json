@@ -1,0 +1,279 @@
+{
+  "checked_at_utc": "2026-12-03T10:05:44.405726+00:00",
+  "scope": "Current Markdown outside maintenance/; historical evidence excluded.",
+  "note": "HTTP reachability is separate from bibliographic and full-text verification.",
+  "links": [
+    {
+      "url": "https://arxiv.org/abs/2001.03038",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2001.03038",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.15778",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2305.15778",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.09479",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2309.09479",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.14482",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2309.14482",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.01341",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2401.01341",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.04877",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2504.04877",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.15188",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2510.15188",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.02732",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2601.02732",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.16359",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2604.16359",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.32424",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2609.32424",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.36494",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2609.36494",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.10608",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2610.10608",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/html/2609.32424",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2609.32424",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/html/2609.32424v1",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2609.32424v1",
+      "result": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/html/2610.10608v1",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2610.10608v1",
+      "result": "reachable"
+    },
+    {
+      "url": "https://cyberclear-bench.github.io/cyberclear/",
+      "status": 200,
+      "final_url": "https://cyberclear-bench.github.io/cyberclear/",
+      "result": "reachable"
+    },
+    {
+      "url": "https://doi.org/10.1109/ICWS62655.2024.00129",
+      "status": 202,
+      "final_url": "https://ieeexplore.ieee.org/document/10707565/",
+      "result": "reachable"
+    },
+    {
+      "url": "https://doi.org/10.1109/TIFS.2021.3098977",
+      "status": 202,
+      "final_url": "https://ieeexplore.ieee.org/document/9492041/",
+      "result": "reachable"
+    },
+    {
+      "url": "https://doi.org/10.1145/3488932.3523261",
+      "status": 403,
+      "result": "blocked-or-error"
+    },
+    {
+      "url": "https://ece.uwaterloo.ca/~wshang/pubs/HetongTSE2020.pdf",
+      "status": 200,
+      "final_url": "https://ece.uwaterloo.ca/~wshang/pubs/HetongTSE2020.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/BlueLionLogram/Logram",
+      "status": 200,
+      "final_url": "https://github.com/BlueLionLogram/Logram",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/CoDS-GCS/OCR-APT",
+      "status": 200,
+      "final_url": "https://github.com/CoDS-GCS/OCR-APT",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/CoDS-GCS/OCR-APT/blob/main/README.md",
+      "status": 200,
+      "final_url": "https://github.com/CoDS-GCS/OCR-APT/blob/main/README.md",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/IntelligentDDS/LogShrink",
+      "status": 200,
+      "final_url": "https://github.com/IntelligentDDS/LogShrink",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/LexusWang/CAPTAIN",
+      "status": 200,
+      "final_url": "https://github.com/LexusWang/CAPTAIN",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/PKU-ASAL/Simulated-Data",
+      "status": 200,
+      "final_url": "https://github.com/PKU-ASAL/Simulated-Data",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/baharhadadi/LLM-meets-ML-Data-efficient-Anomaly-Detection-on-Unstable-Logs",
+      "status": 200,
+      "final_url": "https://github.com/baharhadadi/LLM-meets-ML-Data-efficient-Anomaly-Detection-on-Unstable-Logs",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/logpai/loghub",
+      "status": 200,
+      "final_url": "https://github.com/logpai/loghub",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/marsupialtail/rottnest-vldb-repro",
+      "status": 200,
+      "final_url": "https://github.com/marsupialtail/rottnest-vldb-repro",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/purseclab/ATLAS",
+      "status": 200,
+      "final_url": "https://github.com/purseclab/ATLAS",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/zer0ptr/awesome-llm-log-analysis",
+      "status": 200,
+      "final_url": "https://github.com/zer0ptr/awesome-llm-log-analysis",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/zeyang919/LLM4Log",
+      "status": 200,
+      "final_url": "https://github.com/zeyang919/LLM4Log",
+      "result": "reachable"
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/abstract/document/10386543",
+      "status": 200,
+      "final_url": "https://ieeexplore.ieee.org/abstract/document/10386543",
+      "result": "reachable"
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/document/10707565/",
+      "status": 202,
+      "final_url": "https://ieeexplore.ieee.org/document/10707565/",
+      "result": "reachable"
+    },
+    {
+      "url": "https://jiemingzhu.github.io/pub/pjhe_icws2017.pdf",
+      "status": 200,
+      "final_url": "https://jiemingzhu.github.io/pub/pjhe_icws2017.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://kyuhlee.github.io/",
+      "status": 200,
+      "final_url": "https://kyuhlee.github.io/",
+      "result": "reachable"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s42400-026-00651-x",
+      "status": 200,
+      "final_url": "https://link.springer.com/article/10.1186/s42400-026-00651-x",
+      "result": "reachable"
+    },
+    {
+      "url": "https://netman.aiops.org/~peidan/ANM2023/6.LogAnomalyDetection/phe_icws2017_drain.pdf",
+      "status": 200,
+      "final_url": "https://netman.aiops.org/~peidan/ANM2023/6.LogAnomalyDetection/phe_icws2017_drain.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://orbilu.uni.lu/bitstream/10993/68823/1/3597503.3608129.pdf",
+      "result": "unverified",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "url": "https://orbilu.uni.lu/handle/10993/66011",
+      "result": "unverified",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0167404824006096",
+      "status": 403,
+      "result": "blocked-or-error"
+    },
+    {
+      "url": "https://www.usenix.org/conference/fast21/presentation/wei",
+      "status": 200,
+      "final_url": "https://www.usenix.org/conference/fast21/presentation/wei",
+      "result": "reachable"
+    },
+    {
+      "url": "https://www.usenix.org/system/files/atc25-wei.pdf",
+      "status": 200,
+      "final_url": "https://www.usenix.org/system/files/atc25-wei.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-hossain.pdf",
+      "status": 200,
+      "final_url": "https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-hossain.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://www.vldb.org/pvldb/vol18/p2362-wang.pdf",
+      "status": 200,
+      "final_url": "https://www.vldb.org/pvldb/vol18/p2362-wang.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://yinfangchen.github.io/assets/pdf/rcacopilot_paper.pdf",
+      "status": 200,
+      "final_url": "https://yinfangchen.github.io/assets/pdf/rcacopilot_paper.pdf",
+      "result": "reachable"
+    }
+  ]
+}

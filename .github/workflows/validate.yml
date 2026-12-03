@@ -1,0 +1,27 @@
+name: Validate research index
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.10'
+      - name: Validate paper metadata
+        run: python scripts/validate_metadata.py
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Check generated indexes
+        run: python scripts/generate_index.py --check
+      - name: Check local Markdown links
+        run: python scripts/check_links.py --local-only

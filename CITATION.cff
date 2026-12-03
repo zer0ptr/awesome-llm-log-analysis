@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the original papers for research claims; use this metadata to cite the collection."
+title: "Awesome LLM for Log Analysis"
+type: dataset
+authors:
+  - name: "Awesome LLM for Log Analysis contributors"
+    # Project-level collective attribution, not a personal identity.
+    # TODO (maintainer): add verified personal names/ORCID only if desired.
+url: "https://github.com/zer0ptr/awesome-llm-log-analysis"
+repository-code: "https://github.com/zer0ptr/awesome-llm-log-analysis"
+license: CC-BY-4.0
+abstract: "A curated collection of research papers, benchmarks, datasets, and tools on LLM-based log analysis, intelligent log understanding, and agentic log analytics."

@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-03",
+  "purpose": "Immutable refactoring baseline; not an editable paper catalog. Summary contents are recorded by SHA-256.",
+  "paper_count": 22,
+  "categories": {
+    "root-cause-analysis": 2,
+    "system-debug-logs": 3,
+    "general-log-analysis": 2,
+    "alert-analysis": 2,
+    "log-processing-infrastructure": 6,
+    "apt-analysis": 7
+  },
+  "files": {
+    ".gitattributes": "49b6c07ad2c55f42cbd8e948f14eaf18b4a309b32623fe6407f8ac7291bb81bb",
+    ".gitignore": "763d50ba8536765f322e8eedf7a80ac9a8baca8d83850bc1ea3162e48a0aaff3",
+    "CITATION.cff": "91849d920a0156f011a979c7ce869e43deea771c183fb1b38398263f20adeac7",
+    "CONTRIBUTING.md": "0df27fe6e82494bd38c7558fbce75ed4f34e03b383d71ea3364974f1104c202e",
+    "LICENSE": "fe6b5a8a9d884e8a7b830000219f5a8b3065c0ec1336db099dda0dade877ec53",
+    "README.md": "6ea3fc93351460ffe1b0aa85dd614c7ee8abdd053f5d1359106d71ec0e37b9b8",
+    "VALIDATION.md": "b2e376d12f7d9887dbe8b12aab2e922bfcb941cb730a885d9a7b0531343c4c41",
+    "benchmarks/README.md": "59c8aea3089fce3d5505a3dee021d66bbe4d0e1acd2bf3bcba611cc393578aff",
+    "datasets/README.md": "a90ea516de4a77e1dbf5ed35d316f991e1c5ab47e42ee2f8f7d8aba8190e9672",
+    "experiments/README.md": "6e669663d59f4091c2b1e7e83c1467f419f5dae8f8ccdf379602c66383afb927",
+    "papers/alert-analysis.md": "01b463627c52f652626186710810082594d2432c01fc8903b6a1e5be897ca22e",
+    "papers/apt-analysis.md": "d9a55b4d949d51be578355aaca8287f357f8d56075d070b88dbd9c9f1beb1dfa",
+    "papers/general-log-analysis.md": "e805302105224c140b9d3a95b6e513e1e208e32349e870699bd1a670b1fd49c8",
+    "papers/log-analysis-agents.md": "8a0a898b60680f9eac673259112953cbbb85e617f5c3d4cce6a79a8c36a7a689",
+    "papers/log-processing-infrastructure.md": "c08423666c44628a439ca9c2e1ebeb4d8565e30bbb2838db56e8c2da81302136",
+    "papers/root-cause-analysis.md": "b29cb6ef66dee16532405add684e65e51aa7b3b2b5a15a0545a1dea4481a7c79",
+    "papers/security-log-analysis.md": "0517f090ebb224a8ea77f8fd55881b19ab09f9d288a33eac13dd80177a539fdc",
+    "papers/system-debug-logs.md": "b3337ee517b36768149818f69448408c36b14a632fe5c37bc738f8907d108924",
+    "resources/inventory.md": "c1ac904fd8e07a1123a238b81d516a6b0b0afb7c5abab780725f588bd1a02a23",
+    "resources/link-check.json": "fa40e58d25293189f32324b9a46860d6d426902cd641cd2fd513818d6ca59ac7",
+    "resources/papers.json": "f73e953976005d16971eac0b80eff744434f95f0b2fa45c651c83ca039e9f2be",
+    "resources/README.md": "ce498d05114dc273887204abf447438217352e6ecde59902a407028f5f6f14f5",
+    "scripts/check_external_links.py": "18d43fdd69f33f2e8c4930301e166770675e7b2fd2939a10a7d5396275ca8166",
+    "scripts/maintain.py": "6cf0b39c82c1d0a92e928f384323836d59799ba2bad9fc55e0e276c9e553e59a"
+  },
+  "git_config_sha256": "a1488f8f3d80821da0b82961f6e5e88be7e236580dd68ae8a56e04fc2e6bba29",
+  "records": [
+    {
+      "id": "rcacopilot",
+      "title": "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents",
+      "url": "https://arxiv.org/abs/2305.15778",
+      "primary": "root-cause-analysis",
+      "secondary": [
+        "log-analysis-agents"
+      ],
+      "metadata_sha256": "d5bb693182dc1344c6731b7f4d50829013df9189610c36d910ec0562c4dedcc8",
+      "summary_sha256": {
+        "problem": "a7821ac5daf3b69a957eaee86954f278eae9183770be312085b9a730cfafff46",
+        "method": "796dac51133805d50b48e0a4e5149cb614c2e343dae7e446b5accd14dd05ce51",
+        "results": "39b3e75c107602cf505a309a9f7cb598c466b8f75cb26fb304e6cc9949a6c805",
+        "limitations": "7f4d3241410db23c6052f4b5010ac85859883c5332b871614ba9adef410517e2"
+      }
+    },
+    {
+      "id": "amer-rcl",
+      "title": "Agentic Memory Enhanced Recursive Reasoning for Root Cause Localization in Microservices",
+      "url": "https://arxiv.org/abs/2601.02732",
+      "primary": "root-cause-analysis",
+      "secondary": [
+        "log-analysis-agents"
+      ],
+      "metadata_sha256": "3cad3f22e45a4fd9ec7ef8d844ff0528038998f7f77b56f48ad0fdff90625cc2",
+      "summary_sha256": {
+        "problem": "f5f0d93e0a18813a7bf835b43317fd8db8c512bcd8ce9303674dc69e608c1478",
+        "method": "1281d31add040507ed18400bd35bbe461db71539f56f59330af768a60ff69116",
+        "results": "9ba3e7216abd3c08af39d8f8aa932dc6b1142bbdc9762fd01834bfbc20fc8a6b",
+        "limitations": "f5bf4b46d170ce5a2e6ca21e1541e2943c56a3a4f81df86bc2dfd333a4ec220c"
+      }
+    },
+    {
+      "id": "lograg",
+      "title": "LogRAG: Semi-Supervised Log-based Anomaly Detection with Retrieval-Augmented Generation",
+      "url": "https://doi.org/10.1109/ICWS62655.2024.00129",
+      "primary": "system-debug-logs",
+      "secondary": [],
+      "metadata_sha256": "92753a3e7d0b4560c7649cca75aed0fe4e49de79e4241a8a0d89e09ce43b16a2",
+      "summary_sha256": {
+        "problem": "e8ebe92e2b0d5fdded0c2344fedd0fc07f67475723de070ab46f12d0ca900d08",
+        "method": "993a46df3073d1264d33faefb392cebcf6de47c2376543171435dd98d8d71886",
+        "results": "355c9d5dc8f97f6abc166bf74ed69954d8f58994093b66dc7182dd0579714be2",
+        "limitations": "ba4a0f1d7d9eba4c9e166639ff584bc1df74118f3c2f558d2e89afb4417e6e69"
+      }
+    },
+    {
+      "id": "loggpt",
+      "title": "LogGPT: Log Anomaly Detection via GPT",
+      "url": "https://arxiv.org/abs/2309.14482",
+      "primary": "system-debug-logs",
+      "secondary": [],
+      "metadata_sha256": "882a6c63eca385b6492742fbbdc4e041bd6c7e2b77b0f57fa81551196d161868",
+      "summary_sha256": {
+        "problem": "5a7d1cee8ef82c95f06f44bf1194eaf1f5ebaacb4067af11d85230ad7f222cb5",
+        "method": "130fe7ffffa265f15b6a5ad3acb5a4777d53b6a26af7c50b02b7e07ae4122c92",
+        "results": "bba152ba1b239ab6c8568c70ddeacda8d878e4cc367371f2c5f749fb3b9b22e2",
+        "limitations": "b13aead5778a1e1b2a49618d34cdd303151d0da54aeacef252c85399a8556afa"
+      }
+    },
+    {
+      "id": "sok-log-parsing",
+      "title": "SoK: LLM-based Log Parsing",
+      "url": "https://arxiv.org/abs/2504.04877",
+      "primary": "general-log-analysis",
+      "secondary": [],
+      "metadata_sha256": "0125fa3fcb039531a31344fbcb9e55583ad5c3ba586f842a727a80cc3eed2e78",
+      "summary_sha256": {
+        "problem": "a7ad67ebb1ea56e0c6538215dad0271107b56b8b8dee4d24e41dceb56d3983cc",
+        "method": "271ee8fbb767488a1f76d5675bb93f64399ca5fe1c3a052716edcf7cfc97feca",
+        "results": "316f0f57c7549e45bd2135aff474ad941fc8348f7a258afd3b2ce1454d2f1747",
+        "limitations": "a9c7ef89b1a728f0e21ea40ffce1a94ba64c13b46b43596fb88d3027067aa75c"
+      }
+    },
+    {
+      "id": "llm4log",
+      "title": "LLM4Log: A Systematic Review of Large Language Model-based Log Analysis",
+      "url": "https://arxiv.org/abs/2604.16359",
+      "primary": "general-log-analysis",
+      "secondary": [],
+      "metadata_sha256": "33d5f70592a81ae9fc9578b3bad2cf1f895d61d8567fc421cf95e44b8618ae9e",
+      "summary_sha256": {
+        "problem": "30057ca08f51a7a67eee9c8e0e71c9e693afac2cebcb56e1dff700d41810a26f",
+        "method": "828d1b0b7eb12558106353eff9eb42d5c80d13d8fa37ace49730c8991ab35a42",
+        "results": "8f231b3bb84ab297911fd98302d3a6e96f47709cbbf5b51ee84bf5d7d213ba53",
+        "limitations": "e8b3d7becab3d25a57c39c26a53c200ea04d2981babb2e2edbe9862f6d6738b4"
+      }
+    },
+    {
+      "id": "aida",
+      "title": "From Investigation Failures to Reliable SOC Agents: Understanding and Improving LLM-Based Alert Triage",
+      "url": "https://arxiv.org/abs/2610.10608",
+      "primary": "alert-analysis",
+      "secondary": [
+        "log-analysis-agents",
+        "security-log-analysis"
+      ],
+      "metadata_sha256": "2e37b84bcb3098c5fb9b2aa8fc413877b30a1491a804b21792981a20d19edad8",
+      "summary_sha256": {
+        "problem": "1d4644e3dfad5abe9d1472e56d1c869522ee5bedecb7b855e3d8882c5f2edf01",
+        "method": "a474f1999b401906b2eab2a50282145dd312e564b157984fee934ff88c662adf",
+        "results": "fc328d4b0043a646860072a8875d110342c7f1c88f063c0bd5fcebab16934036",
+        "limitations": "35be9397d2f06d738ab2cda1c2973d60f50d473320bbbbf9f0968e803950069d"
+      }
+    },
+    {
+      "id": "flexlog",
+      "title": "LLM meets ML: Data-efficient Anomaly Detection on Unstable Logs",
+      "url": "https://orbilu.uni.lu/handle/10993/66011",
+      "primary": "system-debug-logs",
+      "secondary": [],
+      "metadata_sha256": "401b88a6646c11600b7ab77709ad7b61dc93897aa80544e610db897d247b85d4",
+      "summary_sha256": {
+        "problem": "b7598a60dae3ccecb9836afdc3db1a0987d1c534e1e22366b6c8ae017dae48c2",
+        "method": "4e38db2dfa2b6c2bd84f667d1b8d10dd8839840154313ae6c2772a18f45f66a2",
+        "results": "860cad5ffbf01329713292ebdd9fc9ce9fecfa526e4eac4c3a7770288110175b",
+        "limitations": "b704039d82267b310bf40526374a8a17ca6b8e4ba081a86396d3a63b40ddf20a"
+      }
+    },
+    {
+      "id": "logram",
+      "title": "Logram: Efficient Log Parsing Using n-Gram Dictionaries",
+      "url": "https://arxiv.org/abs/2001.03038",
+      "primary": "log-processing-infrastructure",
+      "secondary": [],
+      "metadata_sha256": "2221f503ec30614ba84da6ab9233a2b91f035a8037b0d2440d973a4f2e02159a",
+      "summary_sha256": {
+        "problem": "102cbca9eb2d5c07ea56c35602635d357e681d45c57975148e6f653a0e781334",
+        "method": "f65c93474ec81c01759144d17c8c88e6df749e4a9176e9ccb5527375141324f0",
+        "results": "7969024a76de9b419f323bb285b121a2f45035a7d52c38bba20dd4ebfcd3b769",
+        "limitations": "a6dc82309d20da694d430c10273e0ffa210855513614c3af3b8929529c8ae4d4"
+      }
+    },
+    {
+      "id": "drain",
+      "title": "Drain: An Online Log Parsing Approach with Fixed Depth Tree",
+      "url": "https://jiemingzhu.github.io/pub/pjhe_icws2017.pdf",
+      "primary": "log-processing-infrastructure",
+      "secondary": [],
+      "metadata_sha256": "76e747289fb8fb5a31d4f80f61bcd4e6f765abb3e9c428323e8d75a1aaadc269",
+      "summary_sha256": {
+        "problem": "bd5d07bcfbb5f667da207e3c2ab40a3af28733081423a67cfec964cf067e5a08",
+        "method": "db57a04ad2aac6277eb06727288dfc487b928375dae5b11ac6d6adb2162ec329",
+        "results": "0254ff99450647f0acb90666d8bb6e6fe6fb3576c3712bca7be96328a785bcba",
+        "limitations": "bb058a0153e4817a99df331edd128aa25dd2a07ac9fc11458ee956a53cf31ae8"
+      }
+    },
+    {
+      "id": "logcrisp",
+      "title": "LogCrisp: Fast Aggregated Analysis on Large-scale Compressed Logs by Enabling Two-Phase Pattern Extraction and Vectorized Queries",
+      "url": "https://www.usenix.org/system/files/atc25-wei.pdf",
+      "primary": "log-processing-infrastructure",
+      "secondary": [],
+      "metadata_sha256": "7b2f1b6da3d3fe808d64b18b14b67918ac2c70688beb1a32d327b98beb079278",
+      "summary_sha256": {
+        "problem": "140638e825a3d1fc0dd9f42f1766b06a3611a70f5431ab5c737c90d7907e1be8",
+        "method": "a831ff8d5256d57c2819470f517168fdb25019698632f3a2b54478742fe1974f",
+        "results": "f561eb8f36124eadda3d198318c57dff412b1a463da01cbadd92010f350fc6a8",
+        "limitations": "2b7a31ba2f6bfb52072db78cd235188524d1d2540c5b0a6846acde7049665114"
+      }
+    },
+    {
+      "id": "logcloud",
+      "title": "LogCloud: Fast Search of Compressed Logs on Object Storage",
+      "url": "https://www.vldb.org/pvldb/vol18/p2362-wang.pdf",
+      "primary": "log-processing-infrastructure",
+      "secondary": [],
+      "metadata_sha256": "91d2213fafc10bed576938ed4c7934cb540688e7310583eccab7d7b651412018",
+      "summary_sha256": {
+        "problem": "bc2088e44519902e80e0c4715701e73eaaf8005d354454a57305754901766f54",
+        "method": "5b8ab5667f579cacfb46957904cea4e1e811d0137f684182929603e014fef8b0",
+        "results": "a1bcc0ca6fa39c610699cdb786d5663ed239dc2d2abbe36f341efc3b6189da74",
+        "limitations": "4d6a72393b4f0ff966be403aefad21c08aab6aa03109b1deb4ff560e27ee7006"
+      }
+    },
+    {
+      "id": "logreducer",
+      "title": "On the Feasibility of Parser-based Log Compression in Large-Scale Cloud Systems",
+      "url": "https://www.usenix.org/conference/fast21/presentation/wei",
+      "primary": "log-processing-infrastructure",
+      "secondary": [],
+      "metadata_sha256": "704fff243aeb714714c818e89bf47957411a379637cec01312442d7182d00419",
+      "summary_sha256": {
+        "problem": "aae215f66ed1ec2d8d6bc09a318cdf4cb1482b3bdf70d0a627b669f87016440b",
+        "method": "0d209a4f9384f21e11e4c657d99d46c734ddaa00f7c11ba895b75dbdb710c687",
+        "results": "e4c5f17fff13f496cbfb22b881d9a5a1f5ed46e94e1bcbb79bfc9a1ab2e9da40",
+        "limitations": "21199df8cba7c0f3e7cd1cec6e3296b7055d4ef9545d095c24218c7fcc820c8e"
+      }
+    },
+    {
+      "id": "logshrink",
+      "title": "LogShrink: Effective Log Compression by Leveraging Commonality and Variability of Log Data",
+      "url": "https://arxiv.org/abs/2309.09479",
+      "primary": "log-processing-infrastructure",
+      "secondary": [],
+      "metadata_sha256": "e1ae5dcb3de3eff454e3140bfde7671829aac09b8584bc1fe18d1163c6dbdcc1",
+      "summary_sha256": {
+        "problem": "e5480ba5e9e23d39aafa8d5a6ab150090602c7baed11007ef705d154147d5990",
+        "method": "4dd1c6b25f2f05e0e7fb9a929937afd7eb4b8d63f06889d93f2fcf0bb69cff09",
+        "results": "4752eb3a514068fd16b88ada4c6996cdf2cd55a488a73dc2838009edb2a71e77",
+        "limitations": "3aee57e884a6e01ab8f9cd7a9f2630bcf490983618053674c190704afd5eb810"
+      }
+    },
+    {
+      "id": "sleuth",
+      "title": "SLEUTH: Real-time Attack Scenario Reconstruction from COTS Audit Data",
+      "url": "https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-hossain.pdf",
+      "primary": "apt-analysis",
+      "secondary": [
+        "security-log-analysis"
+      ],
+      "metadata_sha256": "871f580006cb7eca670717c6fdf6dca42598fa7b1ab9f0fca900d3dd5f500aae",
+      "summary_sha256": {
+        "problem": "aab117713f07fda29ba1249342c8b5d6057f2f22e03e18083141e718eb705f15",
+        "method": "893f0a2e18d56c5f8fb93b03888e0b1f53f7e10fabf65460c948df3e452f79b6",
+        "results": "2f03801112f5e0c8ae6be4537c7117cd9958fac8033220caa7cc90efc0785c41",
+        "limitations": "0114e74d0893640ba0a2ed0f44dc66bfddf8e38acde9df06f9aa7291fd2623d4"
+      }
+    },
+    {
+      "id": "trace",
+      "title": "TRACE: Enterprise-Wide Provenance Tracking for Real-Time APT Detection",
+      "url": "https://doi.org/10.1109/TIFS.2021.3098977",
+      "primary": "apt-analysis",
+      "secondary": [
+        "security-log-analysis"
+      ],
+      "metadata_sha256": "7bdf82fd318a7cca66ff0aa944fd43c75c3746822f4b0628ffc784384837bcd0",
+      "summary_sha256": {
+        "problem": "29a9962f66e46a0c01715bbded4a5067f9bfabee9f0d334529162d9d0d453ebe",
+        "method": "eb1a4232493bf5e96427f11d8313f9ad7062d42f824dc8ebfca077545d2702a7",
+        "results": "141a5b638166b39d45ae0cec0b90539e71e3addcf76188c7749d23723a219db2",
+        "limitations": "13b095f2d032fd7c841fde06770595183fc4880bfb8a2c7209133a4c2f293be3"
+      }
+    },
+    {
+      "id": "steinerlog",
+      "title": "SteinerLog: Prize Collecting the Audit Logs for Threat Hunting on Enterprise Network",
+      "url": "https://doi.org/10.1145/3488932.3523261",
+      "primary": "alert-analysis",
+      "secondary": [
+        "security-log-analysis",
+        "apt-analysis"
+      ],
+      "metadata_sha256": "d0d9f5227e8f5dcdb8d751c6012cb6c1412fbf187e3cea417dda08e722c85c82",
+      "summary_sha256": {
+        "problem": "2d9e6917d866c830c6b2b42cde466717e82ac00c9e8aa4e7ed0ac12b3f573140",
+        "method": "255ec66318e7ee1b23069f4ec5cd7725119fed97f110738db568f4761686d641",
+        "results": "bdfc1e48b39bd72c00a963e113c910495251ef05b439016628a170619d2259ef",
+        "limitations": "8518fe4d364c16be325f26f35b72d2b0f68ae55a99c05a4a41f48fe01388e3d7"
+      }
+    },
+    {
+      "id": "motiftrace",
+      "title": "MotifTrace: Multi-stage Attack Investigation via Automated Stage Discovery and Path Reconstruction on Provenance Graphs",
+      "url": "https://link.springer.com/article/10.1186/s42400-026-00651-x",
+      "primary": "apt-analysis",
+      "secondary": [
+        "security-log-analysis"
+      ],
+      "metadata_sha256": "7130b26d4bd907892d6b88b1fc937d851e2fdb71394e402ac81d7788f8c97147",
+      "summary_sha256": {
+        "problem": "6024b4dc6a726159aea0ed2242a08f94834f9de32b7ad08db00f9ce5093da741",
+        "method": "283dd2927e35e42e0727b8bf1d735db47caf2f7975bfe1312f456202bb9ce69c",
+        "results": "dd449bbd1bc64e374f49cba99ac97a4770ddca2853279202d85fe75ffd75aa4b",
+        "limitations": "42167645f8de5a465f1d9462005a7e8eb54b9febe407e237bec763a351531c50"
+      }
+    },
+    {
+      "id": "ocr-apt",
+      "title": "OCR-APT: Reconstructing APT Stories from Audit Logs using Subgraph Anomaly Detection and LLMs",
+      "url": "https://arxiv.org/abs/2510.15188",
+      "primary": "apt-analysis",
+      "secondary": [
+        "log-analysis-agents",
+        "security-log-analysis"
+      ],
+      "metadata_sha256": "4d0f392ef39d6d404a3913316765988df3c97627a7e88812ebf65ae45969a94f",
+      "summary_sha256": {
+        "problem": "ded78203b8a00fc6f32110d64db47a5a8d59defd5c9537887d5b90b0253b5f3d",
+        "method": "e49431f3c4c321c9c0f538088c9e5d33d4a8e4dcebaa7f033e898c500df51ba4",
+        "results": "9214e0b9aa18f15c02bca8274779a4dd1f27d9beea62d0cf6da50ba3b2b7333d",
+        "limitations": "ae51392b611ca56d9ef1c9cfd9c637f177e6ec745ccd3f6a0d9d638d4acf3ef0"
+      }
+    },
+    {
+      "id": "anchor",
+      "title": "Know the Normal, Track the Attack: Context-Grounded and Stateful LLM Investigation over System Provenance",
+      "url": "https://arxiv.org/abs/2609.36494",
+      "primary": "apt-analysis",
+      "secondary": [
+        "log-analysis-agents",
+        "security-log-analysis"
+      ],
+      "metadata_sha256": "89e1136e7731dbd0c444014e48e49c1a4224828bb09a6fb8f662b15a4b9fced2",
+      "summary_sha256": {
+        "problem": "0f10586d484294279643e38ec0516fffb7f36b3e4442dae5bb0cfc4df29330e3",
+        "method": "a077fe37a46965b124b4edea886895f96d08460aefecec01cecbf023452f56a5",
+        "results": "98bb1cd76e1f0610645b65054443d1d1ed8503a733577c221be074762bb9a45d",
+        "limitations": "250069163fd06243dc1717bc7346928b1094795c8b7f7b1f53950dc560bcf7b9"
+      }
+    },
+    {
+      "id": "multi-source",
+      "title": "A Multi-source Log Semantic Analysis-based Attack Investigation Approach",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0167404824006096",
+      "primary": "apt-analysis",
+      "secondary": [
+        "security-log-analysis"
+      ],
+      "metadata_sha256": "5558225b9645982bc82c2cf21a8a641ca5f2ecae86f9f385239ad69e07c176b7",
+      "summary_sha256": {
+        "problem": "18b48eea138264f26a1e0e3fdc80e5a05e9fa133fa9c8fb60b155e8e2a78c5de",
+        "method": "caaeb29a228e5b409da57f2de4ffb1e208d30250ccdb37394d99299ce253fe0b",
+        "results": "18e06edf3d991f5feea0c7793b48a0a28897046b4de399708f696dc507040d8d",
+        "limitations": "7ef93fc1c9aa396b0ef79f8c39d5546cc2b76e52f9a6c5f0391819d9172b4f9b"
+      }
+    },
+    {
+      "id": "cyberclear",
+      "title": "CyberClear: A Benchmark for LLM Agent Systems on APT Attack Chain Provenance",
+      "url": "https://arxiv.org/abs/2609.32424",
+      "primary": "apt-analysis",
+      "secondary": [
+        "security-log-analysis",
+        "log-analysis-agents"
+      ],
+      "metadata_sha256": "ede0cb75e93a96d1a6d7e613a044ed0a6e280989a0c56a6e51b517bc2d17244d",
+      "summary_sha256": {
+        "problem": "d8c4fefa5418d3e594b5b17371110f7b479ddde5748d3f705c3b1d92d41ae544",
+        "method": "32d4ed5fc36607dfcf81d391a9d1bfdef245b51781b39b7ee55d60f83e089075",
+        "results": "4ba0ef69cb9ac74c062c62e3b0bbed56c0b64b4dbc48c5d40d253ce81e44b56d",
+        "limitations": "a24473e445446eb908a95c92f02fe5112fc4cd6e97591bd33c8f1a7b9ffbe3dc"
+      }
+    }
+  ]
+}

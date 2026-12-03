@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "baseline_count": 22,
+  "final_count": 22,
+  "added_records": [],
+  "removed_records": [],
+  "changed_record_fields": [],
+  "unchanged_summary_fields": 88,
+  "unchanged_complete_paper_bodies": 22,
+  "canonical_file_content_unchanged": true,
+  "unchanged_files": [
+    "benchmarks/README.md",
+    "datasets/README.md",
+    "experiments/README.md",
+    "CITATION.cff",
+    "LICENSE"
+  ],
+  "tool_table_unchanged": true,
+  "git_config_unchanged": true,
+  "paper_catalog_locations": [
+    "data/papers.json"
+  ]
+}
