@@ -42,7 +42,7 @@ def paper_index(records, prefix=''):
 
 
 def inventory(records):
-    text = '| ID | Supplied title | Year | Primary | Secondary | Source | Verification |\n|---|---|---:|---|---|---|---|\n'
+    text = '| ID | Recorded title | Year | Primary | Secondary | Source | Verification |\n|---|---|---:|---|---|---|---|\n'
     for p in records:
         title = p['title'] if p['id'] == 'cyberclear' else p['source_heading']
         text += f"| {p['id']} | [{title}]({p['url']}) | {p['year']} | {p['primary']} | {', '.join(p['secondary']) or '—'} | {p['source']} | {p['verification']} |\n"

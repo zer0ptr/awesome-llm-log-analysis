@@ -1,0 +1,39 @@
+$ python scripts/generate_index.py
+Updated 0 files; detailed paper notes and manual sections preserved.
+Exit code: 0
+
+$ python scripts/validate_metadata.py
+Metadata and category indexes valid: 22 records, no duplicates; 4 bibliographic follow-ups recorded.
+Exit code: 0
+
+$ python -m unittest discover -s tests -v
+test_duplicate_full_entry_is_detected (test_categories.CategoryTests.test_duplicate_full_entry_is_detected) ... ok
+test_generated_indexes_are_current_and_deterministic (test_categories.CategoryTests.test_generated_indexes_are_current_and_deterministic) ... ok
+test_invalid_classification_is_rejected (test_categories.CategoryTests.test_invalid_classification_is_rejected) ... ok
+test_manual_prose_and_research_notes_survive_generation (test_categories.CategoryTests.test_manual_prose_and_research_notes_survive_generation) ... ok
+test_missing_markers_fail_without_replacing_document (test_categories.CategoryTests.test_missing_markers_fail_without_replacing_document) ... ok
+test_primary_and_secondary_categories_exist (test_categories.CategoryTests.test_primary_and_secondary_categories_exist) ... ok
+test_actual_repository_links_resolve (test_markdown_links.MarkdownLinkTests.test_actual_repository_links_resolve) ... ok
+test_http_success_and_challenge_are_distinct (test_markdown_links.MarkdownLinkTests.test_http_success_and_challenge_are_distinct) ... ok
+test_missing_files_and_anchors_are_reported (test_markdown_links.MarkdownLinkTests.test_missing_files_and_anchors_are_reported) ... ok
+test_parser_ignores_code_and_preserves_balanced_urls (test_markdown_links.MarkdownLinkTests.test_parser_ignores_code_and_preserves_balanced_urls) ... ok
+test_remote_failures_are_separate_categories (test_markdown_links.MarkdownLinkTests.test_remote_failures_are_separate_categories) ... ok
+test_repeated_heading_anchors (test_markdown_links.MarkdownLinkTests.test_repeated_heading_anchors) ... ok
+test_each_paper_has_one_complete_primary_entry (test_paper_records.PaperRecordTests.test_each_paper_has_one_complete_primary_entry) ... ok
+test_invalid_records_are_rejected (test_paper_records.PaperRecordTests.test_invalid_records_are_rejected) ... ok
+test_real_catalog_is_nonempty_and_valid (test_paper_records.PaperRecordTests.test_real_catalog_is_nonempty_and_valid) ... ok
+test_refactoring_baseline_is_preserved (test_paper_records.PaperRecordTests.test_refactoring_baseline_is_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.305s
+
+OK
+Exit code: 0
+
+$ python scripts/generate_index.py --check
+Generated indexes match 22 paper records.
+Exit code: 0
+
+$ python scripts/check_links.py --local-only
+Local Markdown links: 171 checked; 0 errors.
+Exit code: 0

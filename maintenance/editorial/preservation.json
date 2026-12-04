@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "paper_count": 22,
+  "protected_fields_unchanged": [
+    "id",
+    "title",
+    "year",
+    "url",
+    "authors",
+    "venue",
+    "keywords",
+    "primary",
+    "secondary",
+    "description",
+    "source_heading",
+    "evidence",
+    "pending_metadata",
+    "problem",
+    "method"
+  ],
+  "experiment_numeric_tokens": 150,
+  "experiment_numeric_table_tokens": 106,
+  "missing_numeric_tokens": [],
+  "added_numeric_tokens": [],
+  "environment_lines_unchanged": true,
+  "original_baseline_unchanged": true,
+  "scientific_limitations_review": "Sampling, simulated datasets, cache differences, timing boundaries, missing reproducibility evidence and missing accuracy evaluation retained."
+}

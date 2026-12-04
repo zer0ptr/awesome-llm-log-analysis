@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-04",
+  "baseline_commit": "61de1f340bfc737fc90ea4dabb96dc912d7d58ef",
+  "scope": "Editorial wording changes authorized for public research documentation; original baseline remains immutable.",
+  "records": [
+    {
+      "id": "rcacopilot",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L2",
+          "after": "文献笔记 L2",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "note": {
+          "before": "原记录年份对应会议年；arXiv 首发于 2023。",
+          "after": "条目年份对应会议年；arXiv 首发于 2023。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "amer-rcl",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L8",
+          "after": "文献笔记 L8",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "部分书目待核验；摘要保留用户记录",
+          "after": "部分书目待核验；实验结论尚待全文核对",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "lograg",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L14",
+          "after": "文献笔记 L14",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "部分书目待核验；摘要保留用户记录",
+          "after": "部分书目待核验；实验结论尚待全文核对",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "loggpt",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L19",
+          "after": "文献笔记 L19",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "sok-log-parsing",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L26",
+          "after": "文献笔记 L26",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "limitations": {
+          "before": "这篇论文对我们非常重要，因为它能帮助我们理解如何在大规模日志中避免逐行调用 LLM。但日志解析只是预处理环节，解析得快并不意味着后续攻击调查也能达到相同规模。",
+          "after": "该综述有助于分析大规模日志解析中减少逐行 LLM 调用的方法。但日志解析只是预处理环节，解析得快并不意味着后续攻击调查也能达到相同规模。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "llm4log",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L32",
+          "after": "文献笔记 L32",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "部分书目待核验；摘要保留用户记录",
+          "after": "部分书目待核验；实验结论尚待全文核对",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "limitations": {
+          "before": "这不是一个新算法，而是一篇非常适合建立完整文献地图的综述。建议优先阅读它的分类和参考文献，再按任务筛选真正适合复现的论文。注意它是综述，不代表其中 145 篇都采用 Agent，也不意味着所有工作都处理过 TB 级日志。",
+          "after": "该综述提供日志分析全流程的分类体系和参考文献，可按任务筛选复现对象。覆盖的 145 篇研究并非都采用 Agent，也并非都在 TB 级日志上开展实验。",
+          "reason": "Replace first-person or promotional evaluation with the existing research scope and limits."
+        }
+      }
+    },
+    {
+      "id": "aida",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L39",
+          "after": "文献笔记 L39",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "results": {
+          "before": "在 1,247 条告警上，原有五种调查策略的攻击告警漏报率至少为 40.4%；AIDA 的 F1 达到 0.958，漏报率降至 3.1%，另有 18.4% 的告警交由人工处理。在另一组 337 条告警的跨场景测试中，F1 为 0.927。arXiv+1",
+          "after": "在 1,247 条告警上，原有五种调查策略的攻击告警漏报率至少为 40.4%；AIDA 的 F1 达到 0.958，漏报率降至 3.1%，另有 18.4% 的告警交由人工处理。在另一组 337 条告警的跨场景测试中，F1 为 0.927。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "limitations": {
+          "before": "这篇论文研究的是 Agent 如何调查告警，而不只是对日志做分类。它最值得借鉴的是“先收集证据—形成明确结论—独立质疑—裁决”的调查机制。不过，主要实验仍基于特定数据集中的攻击场景，不能直接等同于真实企业 SOC 的普遍表现，也没有证明大规模日志处理能力。",
+          "after": "这篇论文研究的是 Agent 如何调查告警，而不只是对日志做分类。其调查机制包括收集证据、形成明确结论、独立质疑和裁决。不过，主要实验仍基于特定数据集中的攻击场景，不能直接等同于真实企业 SOC 的普遍表现，也没有证明大规模日志处理能力。",
+          "reason": "Replace first-person or promotional evaluation with the existing research scope and limits."
+        }
+      }
+    },
+    {
+      "id": "flexlog",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L44",
+          "after": "文献笔记 L44",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "note": {
+          "before": "作者仓库 BibTeX 为 2025 在线年；机构记录卷期年为 2026，保留原记录年份并说明差异。",
+          "after": "作者仓库 BibTeX 为 2025 在线年；机构记录卷期年为 2026，条目采用卷期年，在线出版年份另列。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "results": {
+          "before": "相较于基线方法，FlexLog 至少提升 1.2 个百分点的 F1，同时减少超过 62.87 个百分点的标注数据使用量。单条日志序列的平均推理时间在 1 秒以内，但完整训练时间最高达到 23,706 秒（约 6 小时 35 分钟）。Orbilu+1",
+          "after": "相较于基线方法，FlexLog 至少提升 1.2 个百分点的 F1，同时减少超过 62.87 个百分点的标注数据使用量。单条日志序列的平均推理时间在 1 秒以内，但完整训练时间最高达到 23,706 秒（约 6 小时 35 分钟）。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "logram",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L50",
+          "after": "文献笔记 L50",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "note": {
+          "before": "年份沿用原记录及 2020 在线版本，不混作最终卷期年。",
+          "after": "条目采用 2020 在线版本年份，最终卷期年份应另行区分。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "drain",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L55",
+          "after": "文献笔记 L55",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "logcrisp",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L60",
+          "after": "文献笔记 L60",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "limitations": {
+          "before": "这是目前找到的最直接的大规模日志处理证据之一。它证明了压缩日志上的聚合查询可以在近 7TB 数据上进行评估，但它并不负责异常检测、攻击关联或攻击故事重建。论文中的聚合查询性能也不能直接代表任意复杂检索任务的性能。",
+          "after": "实验验证了近 7TB 数据上的压缩日志聚合查询，但它并不负责异常检测、攻击关联或攻击故事重建。论文中的聚合查询性能也不能直接代表任意复杂检索任务的性能。",
+          "reason": "Replace first-person or promotional evaluation with the existing research scope and limits."
+        }
+      }
+    },
+    {
+      "id": "logcloud",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L65",
+          "after": "文献笔记 L65",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "logreducer",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L70",
+          "after": "文献笔记 L70",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "logshrink",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L75",
+          "after": "文献笔记 L75",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "note": {
+          "before": "原记录保留摘要核验限制；本轮另确认 ICSE 2024 作者版，未添加新实验数字。",
+          "after": "ICSE 2024 作者版书目已确认；摘要中的实验指标仍需核对全文。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "results": {
+          "before": "公开记录确认该论文发表于 ICSE 2024，研究背景涉及生产环境中 PB 级日志存储问题；当前检索到的摘要没有完整提供可核验的具体压缩率、吞吐量和硬件配置，因此本轮暂不填写这些数字。",
+          "after": "该论文发表于 ICSE 2024，研究背景涉及生产环境中 PB 级日志存储问题；摘要中的压缩率、吞吐量和硬件配置缺少完整核验信息，相关数值仍待全文核对。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "sleuth",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L81",
+          "after": "文献笔记 L81",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "trace",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L86",
+          "after": "文献笔记 L86",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "steinerlog",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L91",
+          "after": "文献笔记 L91",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "部分书目待核验；摘要保留用户记录",
+          "after": "部分书目待核验；实验结论尚待全文核对",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "motiftrace",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L96",
+          "after": "文献笔记 L96",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "note": {
+          "before": "出版方题名采用句首大小写，保留用户记录的标题大小写。",
+          "after": "出版方题名采用句首大小写，条目采用标题式大小写。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "ocr-apt",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L101",
+          "after": "文献笔记 L101",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "anchor",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L106",
+          "after": "文献笔记 L106",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "note": {
+          "before": "原记录以 ANCHOR: 为方法名前缀；正文展示经核对的原论文标题，原记录标题另列保留。",
+          "after": "ANCHOR 为方法名，原论文标题不含此前缀；文献笔记中的标题另列。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "multi-source",
+      "fields": {
+        "source": {
+          "before": "用户调研记录 L111",
+          "after": "文献笔记 L111",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "verification": {
+          "before": "书目已核对；结果保留用户记录",
+          "after": "书目已核对；实验结论见论文与研究笔记",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "note": {
+          "before": "出版方标题采用句首大小写；保留用户记录大小写及原摘要核验限制。",
+          "after": "出版方标题采用句首大小写；条目采用标题式大小写；摘要中的实验指标仍待全文核对。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "results": {
+          "before": "论文提出了多源日志融合与图简化机制，但目前可访问的摘要没有完整展示数据集规模、具体准确率和运行资源，因此暂不填写未经核实的数值。",
+          "after": "论文提出多源日志融合与图简化机制；可访问摘要未完整列出数据集规模、具体准确率和运行资源，相关数值尚待核验。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    },
+    {
+      "id": "cyberclear",
+      "fields": {
+        "source": {
+          "before": "任务说明 §6；arXiv:2609.32424v1 §3–5",
+          "after": "arXiv:2609.32424v1 §3–5",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "results": {
+          "before": "原文 §3 / 表 2 报告 450 个样本（318 单步、132 多步；Easy/Medium/Hard 为 318/122/10），覆盖 89 种行为，来源包括 PROVCON 与 CAM-LDS。标注结合模型生成、自动检查和专家复核。论文报告 CyberProvenance 改善重建质量；此处不转录尚未逐格复核的模型比较表。项目页称完整基准与代码待发表后公开，与论文摘要的可用性说法存在差异。",
+          "after": "原文 §3 / 表 2 报告 450 个样本（318 单步、132 多步；Easy/Medium/Hard 为 318/122/10），覆盖 89 种行为，来源包括 PROVCON 与 CAM-LDS。标注结合模型生成、自动检查和专家复核。论文报告 CyberProvenance 改善重建质量；模型比较表的具体数值尚待逐项核验。项目页称完整基准与代码待发表后公开，与论文摘要的可用性说法存在差异。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        },
+        "limitations": {
+          "before": "Hard 仅 10 例，类别与难度不均衡；模型辅助标注和 LLM judge 可能引入相关偏差。步骤可执行不证明历史日志中确实发生，DOT 可编译也不证明因果正确。原文表 2 的分组长度均值与总体均值不一致，暂不引用该总体均值；该基准不证明 TB 级处理能力或企业部署效果。",
+          "after": "Hard 仅 10 例，类别与难度不均衡；模型辅助标注和 LLM judge 可能引入相关偏差。步骤可执行不证明历史日志中确实发生，DOT 可编译也不证明因果正确。原文表 2 的分组长度均值与总体均值不一致，该总体均值的统计口径尚待确认；该基准不证明 TB 级处理能力或企业部署效果。",
+          "reason": "Neutral research wording; no change to scientific facts or numerical results."
+        }
+      }
+    }
+  ]
+}

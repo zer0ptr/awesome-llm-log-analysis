@@ -17,9 +17,19 @@ class PaperRecordTests(unittest.TestCase):
     def test_refactoring_baseline_is_preserved(self):
         baseline = json.loads((ROOT / 'maintenance/validation/baseline.json').read_text(encoding='utf-8'))
         records = {p['id']: p for p in load_records()}
+        ledger = json.loads((ROOT / 'maintenance/editorial/paper-changes.json').read_text(encoding='utf-8'))
+        amendments = {p['id']: p['fields'] for p in ledger['records']}
+        self.assertEqual(len(amendments), len(ledger['records']))
+        self.assertTrue(amendments.keys() <= records.keys())
         # New papers may be added without weakening the original content guard.
         for old in baseline['records']:
-            p = records[old['id']]
+            p = copy.deepcopy(records[old['id']])
+            # Exact, reviewed prose amendments do not replace the historical baseline.
+            for field, change in amendments.get(p['id'], {}).items():
+                self.assertIn(field, ('source', 'verification', 'note', 'results', 'limitations'))
+                self.assertEqual(change['after'], p[field], (p['id'], field))
+                self.assertTrue(change['reason'])
+                p[field] = change['before']
             for field in ('title', 'url', 'primary', 'secondary'):
                 self.assertEqual(old[field], p[field], (p['id'], field))
             for field in SUMMARY_FIELDS:

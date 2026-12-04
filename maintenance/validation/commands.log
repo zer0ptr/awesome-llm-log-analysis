@@ -1,7 +1,3 @@
-$ python scripts/generate_index.py
-Updated 0 files; detailed paper notes and manual sections preserved.
-Exit code: 0
-
 $ python scripts/validate_metadata.py
 Metadata and category indexes valid: 22 records, no duplicates; 4 bibliographic follow-ups recorded.
 Exit code: 0
@@ -13,6 +9,10 @@ test_invalid_classification_is_rejected (test_categories.CategoryTests.test_inva
 test_manual_prose_and_research_notes_survive_generation (test_categories.CategoryTests.test_manual_prose_and_research_notes_survive_generation) ... ok
 test_missing_markers_fail_without_replacing_document (test_categories.CategoryTests.test_missing_markers_fail_without_replacing_document) ... ok
 test_primary_and_secondary_categories_exist (test_categories.CategoryTests.test_primary_and_secondary_categories_exist) ... ok
+test_editorial_summary_changes_preserve_numerical_results (test_documentation.DocumentationTests.test_editorial_summary_changes_preserve_numerical_results) ... ok
+test_experiment_table_values_are_preserved (test_documentation.DocumentationTests.test_experiment_table_values_are_preserved) ... ok
+test_measurement_scope_and_limits_remain_explicit (test_documentation.DocumentationTests.test_measurement_scope_and_limits_remain_explicit) ... ok
+test_public_prose_has_no_conversation_attribution (test_documentation.DocumentationTests.test_public_prose_has_no_conversation_attribution) ... ok
 test_actual_repository_links_resolve (test_markdown_links.MarkdownLinkTests.test_actual_repository_links_resolve) ... ok
 test_http_success_and_challenge_are_distinct (test_markdown_links.MarkdownLinkTests.test_http_success_and_challenge_are_distinct) ... ok
 test_missing_files_and_anchors_are_reported (test_markdown_links.MarkdownLinkTests.test_missing_files_and_anchors_are_reported) ... ok
@@ -25,7 +25,7 @@ test_real_catalog_is_nonempty_and_valid (test_paper_records.PaperRecordTests.tes
 test_refactoring_baseline_is_preserved (test_paper_records.PaperRecordTests.test_refactoring_baseline_is_preserved) ... ok
 
 ----------------------------------------------------------------------
-Ran 16 tests in 0.305s
+Ran 20 tests in 0.357s
 
 OK
 Exit code: 0
@@ -35,5 +35,13 @@ Generated indexes match 22 paper records.
 Exit code: 0
 
 $ python scripts/check_links.py --local-only
-Local Markdown links: 171 checked; 0 errors.
+Local Markdown links: 170 checked; 0 errors.
+Exit code: 0
+
+$ git diff --check
+warning: in the working copy of 'data/papers.json', CRLF will be replaced by LF the next time Git touches it
+Exit code: 0
+
+$ python scripts/check_links.py --local-only
+Local Markdown links: 173 checked; 0 errors.
 Exit code: 0

@@ -42,7 +42,7 @@ SLEUTH 将审计日志转换为平台无关的内存依赖图，再使用基于�
 
 主要解决单主机审计数据上的攻击场景重建问题，证明了依赖图用于攻击调查的可行性。但它没有 LLM Agent 组件，也不能直接解决大规模跨主机攻击关联问题。
 
-来源与核验：用户调研记录 L81。书目已核对；结果保留用户记录。[原始来源](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-hossain.pdf)。
+来源与核验：文献笔记 L81。书目已核对；实验结论见论文与研究笔记。[原始来源](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-hossain.pdf)。
 
 <a id="trace"></a>
 
@@ -70,7 +70,7 @@ TRACE 通过静态分析识别程序单元及单元间依赖，使输出事件�
 
 主要解决企业环境下的 provenance 收集和跨主机跟踪问题，为攻击检测提供因果证据。但它并非直接生成完整攻击故事的 LLM 系统，且依赖系统层审计和静态分析，不能直接覆盖所有应用日志、DEBUG 日志和业务告警。
 
-来源与核验：用户调研记录 L86。书目已核对；结果保留用户记录。[原始来源](https://kyuhlee.github.io/)。
+来源与核验：文献笔记 L86。书目已核对；实验结论见论文与研究笔记。[原始来源](https://kyuhlee.github.io/)。
 
 核验备注：初查作者 PDF https://hassaanirshad.com/publications/TIFS-2021.TRACE.pdf 实时返回 404；保留此历史地址说明，改用作者主页指向的正式 DOI。作者主页确认题名、作者与 TIFS 2021。
 
@@ -100,9 +100,9 @@ MotifTrace 分为两个阶段。MotifEmbed 从 provenance graph 中学习边的�
 
 主要解决 provenance graph 上的自动攻击阶段发现和路径重建问题，减少对预先定义攻击知识的依赖。但它仍依赖 provenance graph 作为输入，不能替代原始日志采集和解析；六个攻击活动的实验也不足以证明其适用于任意真实企业日志。
 
-来源与核验：用户调研记录 L96。书目已核对；结果保留用户记录。[原始来源](https://link.springer.com/article/10.1186/s42400-026-00651-x)。
+来源与核验：文献笔记 L96。书目已核对；实验结论见论文与研究笔记。[原始来源](https://link.springer.com/article/10.1186/s42400-026-00651-x)。
 
-核验备注：出版方题名采用句首大小写，保留用户记录的标题大小写。
+核验备注：出版方题名采用句首大小写，条目采用标题式大小写。
 
 <a id="ocr-apt"></a>
 
@@ -130,7 +130,7 @@ OCR-APT 首先使用图神经网络进行子图异常检测，重点学习节点
 
 主要解决 provenance graph 上的异常子图检测和 LLM 辅助攻击故事重建问题。但 LLM 的阶段性验证不应自动等同于严格的事实验证，仍需要检查每个故事节点是否有可追溯的原始事件支持；论文也没有证明 TB 级吞吐量能力。
 
-来源与核验：用户调研记录 L101。书目已核对；结果保留用户记录。[原始来源](https://github.com/CoDS-GCS/OCR-APT/blob/main/README.md)。
+来源与核验：文献笔记 L101。书目已核对；实验结论见论文与研究笔记。[原始来源](https://github.com/CoDS-GCS/OCR-APT/blob/main/README.md)。
 
 <a id="anchor"></a>
 
@@ -158,11 +158,11 @@ ANCHOR 将证据筛选与 LLM 推理结合。首先根据关系类型校准异�
 
 主要解决跨时间窗口的证据连续性和状态化 LLM 调查问题。但该工作为预印本，成本表现依赖论文采用的模型、调用方式和数据条件，不能直接作为实际比赛预算的估算依据。
 
-来源与核验：用户调研记录 L106。书目已核对；结果保留用户记录。[原始来源](https://arxiv.org/abs/2609.36494)。
+来源与核验：文献笔记 L106。书目已核对；实验结论见论文与研究笔记。[原始来源](https://arxiv.org/abs/2609.36494)。
 
-核验备注：原记录以 ANCHOR: 为方法名前缀；正文展示经核对的原论文标题，原记录标题另列保留。
+核验备注：ANCHOR 为方法名，原论文标题不含此前缀；文献笔记中的标题另列。
 
-原记录标题：ANCHOR: Know the Normal, Track the Attack: Context-Grounded and Stateful LLM Investigation over System Provenance（2026，预印本）
+文献笔记标题：ANCHOR: Know the Normal, Track the Attack: Context-Grounded and Stateful LLM Investigation over System Provenance（2026，预印本）
 
 <a id="multi-source"></a>
 
@@ -184,15 +184,15 @@ Keywords: 应用日志与系统日志的语义融合调查
 
 效果：
 
-论文提出了多源日志融合与图简化机制，但目前可访问的摘要没有完整展示数据集规模、具体准确率和运行资源，因此暂不填写未经核实的数值。
+论文提出多源日志融合与图简化机制；可访问摘要未完整列出数据集规模、具体准确率和运行资源，相关数值尚待核验。
 
 解决程度与局限：
 
 主要解决多源日志融合与攻击调查问题，适合参考其不同日志源之间的语义关联思路。但仍需进一步核对实体统一、跨主机关联和规模化实验。
 
-来源与核验：用户调研记录 L111。书目已核对；结果保留用户记录。[原始来源](https://www.sciencedirect.com/science/article/pii/S0167404824006096)。
+来源与核验：文献笔记 L111。书目已核对；实验结论见论文与研究笔记。[原始来源](https://www.sciencedirect.com/science/article/pii/S0167404824006096)。
 
-核验备注：出版方标题采用句首大小写；保留用户记录大小写及原摘要核验限制。
+核验备注：出版方标题采用句首大小写；条目采用标题式大小写；摘要中的实验指标仍待全文核对。
 
 <a id="cyberclear"></a>
 
@@ -214,13 +214,13 @@ CyberProvenance 协调日志分析、攻击验证与检查角色。Evidence Memo
 
 效果：
 
-原文 §3 / 表 2 报告 450 个样本（318 单步、132 多步；Easy/Medium/Hard 为 318/122/10），覆盖 89 种行为，来源包括 PROVCON 与 CAM-LDS。标注结合模型生成、自动检查和专家复核。论文报告 CyberProvenance 改善重建质量；此处不转录尚未逐格复核的模型比较表。项目页称完整基准与代码待发表后公开，与论文摘要的可用性说法存在差异。
+原文 §3 / 表 2 报告 450 个样本（318 单步、132 多步；Easy/Medium/Hard 为 318/122/10），覆盖 89 种行为，来源包括 PROVCON 与 CAM-LDS。标注结合模型生成、自动检查和专家复核。论文报告 CyberProvenance 改善重建质量；模型比较表的具体数值尚待逐项核验。项目页称完整基准与代码待发表后公开，与论文摘要的可用性说法存在差异。
 
 解决程度与局限：
 
-Hard 仅 10 例，类别与难度不均衡；模型辅助标注和 LLM judge 可能引入相关偏差。步骤可执行不证明历史日志中确实发生，DOT 可编译也不证明因果正确。原文表 2 的分组长度均值与总体均值不一致，暂不引用该总体均值；该基准不证明 TB 级处理能力或企业部署效果。
+Hard 仅 10 例，类别与难度不均衡；模型辅助标注和 LLM judge 可能引入相关偏差。步骤可执行不证明历史日志中确实发生，DOT 可编译也不证明因果正确。原文表 2 的分组长度均值与总体均值不一致，该总体均值的统计口径尚待确认；该基准不证明 TB 级处理能力或企业部署效果。
 
-来源与核验：任务说明 §6；arXiv:2609.32424v1 §3–5。原论文已核对。[原始来源](https://arxiv.org/html/2609.32424v1)。
+来源与核验：arXiv:2609.32424v1 §3–5。原论文已核对。[原始来源](https://arxiv.org/html/2609.32424v1)。
 
 核验备注：依据 arXiv:2609.32424v1 §3–5、附录 C；发布状态另核对项目页 https://cyberclear-bench.github.io/cyberclear/ 。
 

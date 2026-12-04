@@ -6,7 +6,7 @@
 
 1. 在 `data/papers.json` 中添加或修改记录。每篇使用唯一、稳定的 `id`，保留英文标题和原始论文 URL。预印本、会议版本、在线出版年与卷期年有差异时写入 `note`，不要静默覆盖原记录。
 2. 提供作者、年份、实际 venue、关键词、主分类、次分类、来源位置、核验状态和证据 URL。信息未能确认时使用 `Not reported（待核验）`，不要猜测。
-3. 用中文说明问题、机制、效果和解决边界。数值结论应给出论文版本、节/表/图位置及指标定义；区分作者报告、用户实测与实际部署。
+3. 用中文说明问题、机制、效果和解决边界。数值结论应给出论文版本、节/表/图位置及指标定义；区分论文报告、实现测量与实际部署。
 4. 每篇只设一个主分类，以主要贡献为准。Agent、安全日志等次分类通过交叉链接呈现；传统解析和压缩不应标为 LLM Agent。
 5. 执行下方维护命令。检查外链报告并人工确认目标标题；HTTP 403、超时或验证页应标为未核验，不直接删文献。
 6. 重新生成 `resources/inventory.md` 并更新 `VALIDATION.md`，通过官方仓库的 pull request 提交可审阅修改。
@@ -47,7 +47,7 @@ Keywords: Keyword 1, Keyword 2, Keyword 3
 
 新实验至少记录输入来源、截取方法、原始/转换后数量、版本与提交、机器配置、线程、训练配置、缓存状态、计时起止、峰值内存口径、运行日志和准确性指标。缺失字段标明待补充。分阶段耗时之和与连续端到端测量分别报告；模拟数据、作者缓存、自训练模型和作者模型分别记录。耗时低不能推出检测有效。
 
-现有实验来自维护者提供的记录，本次整理没有重跑模型。任何纠正应保留历史测量和新测量的关系。
+实验更正应标明测量条件、运行证据及与历史结果的关系。计算成本和检测准确性应分别评估。
 
 ## Attribution
 
@@ -69,6 +69,6 @@ python scripts/check_links.py --local-only
 
 For external links, run `python scripts/check_links.py`. Results are saved in `maintenance/validation/link-check.json`; local defects fail the command, while external errors are reported separately and remain advisory. Historical maintenance links are excluded from external checks. Archive a useful previous report before replacing it, then update [VALIDATION.md](VALIDATION.md) and the [detailed report](maintenance/validation/latest-report.md). HTTP success, accessibility, bibliographic verification, and full-text verification are separate evidence levels.
 
-`data/papers.json` is the sole editable structured catalog. `resources/inventory.md` is its generated provenance view. Tests check the current data, unique full entries, category references, local links, deterministic generation, and preservation of manual sections. The immutable refactoring baseline in `maintenance/validation/baseline.json` guards the original paper metadata and summaries; an intentional future scientific correction should include evidence and an explicitly reviewed baseline update.
+`data/papers.json` is the sole editable structured catalog. `resources/inventory.md` is its generated provenance view. Tests check the current data, unique full entries, category references, local links, deterministic generation, and preservation of manual sections. The immutable refactoring baseline in `maintenance/validation/baseline.json` guards the original paper metadata and summaries; editorial amendments are recorded with exact before/after text and rationale in `maintenance/editorial/paper-changes.json`; scientific corrections require supporting evidence and an explicit baseline review.
 
 Directories: `papers/`, `benchmarks/`, `datasets/`, `tools/`, and `experiments/` contain research material; `resources/` contains provenance; `scripts/` and `tests/` contain maintenance code; `maintenance/` contains detailed internal records. GitHub Actions runs offline checks on pushes and pull requests, without requiring external websites to be available.

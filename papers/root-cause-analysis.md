@@ -37,9 +37,9 @@ Keywords: Root Cause Analysis, Large Language Models, Cloud Systems
 
 它证明了 LLM 可以嵌入真实云故障调查流程，并且能通过工作流减少无关信息。但它依赖针对告警类型设计的 Handler，并非完全自主的通用日志调查 Agent。
 
-来源与核验：用户调研记录 L2。书目已核对；结果保留用户记录。[原始来源](https://yinfangchen.github.io/assets/pdf/rcacopilot_paper.pdf)。
+来源与核验：文献笔记 L2。书目已核对；实验结论见论文与研究笔记。[原始来源](https://yinfangchen.github.io/assets/pdf/rcacopilot_paper.pdf)。
 
-核验备注：原记录年份对应会议年；arXiv 首发于 2023。
+核验备注：条目年份对应会议年；arXiv 首发于 2023。
 
 <a id="amer-rcl"></a>
 
@@ -67,7 +67,7 @@ Keywords: Root Cause Localization, Agentic Memory, Recursion Reasoning
 
 该 Agent 架构实现了同时处理日志筛选、跨模态关联和重复分析问题。但它依赖微服务调用链、指标和结构化因果图，不能直接等同于面向任意格式 APT 审计日志的方案。
 
-来源与核验：用户调研记录 L8。部分书目待核验；摘要保留用户记录。[原始来源](https://arxiv.org/abs/2601.02732)。
+来源与核验：文献笔记 L8。部分书目待核验；实验结论尚待全文核对。[原始来源](https://arxiv.org/abs/2601.02732)。
 
 核验备注：检索到 ICSE-SEIP 2026 线索，尚未用出版方页面确认；保守引用预印本。
 

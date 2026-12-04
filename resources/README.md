@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Papers](../papers/README.md)
 
-- [Paper inventory](inventory.md): original supplied titles, source locations, category assignments, verification status, and version notes.
+- [Paper inventory](inventory.md): paper titles, source locations, category assignments, verification status, and version notes.
 - [Structured paper records](../data/papers.json): the canonical catalog, including bibliographic metadata and Chinese research summaries.
 - [Validation summary](../VALIDATION.md): current checks and outstanding bibliographic issues.
 

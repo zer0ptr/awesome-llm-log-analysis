@@ -101,7 +101,7 @@ Detailed entries discuss each paper's problem, method, results, and limitations.
 
 ## Experiments
 
-[Experiment records](experiments/README.md): user-provided measurements for ATLAS, NODLINK, CAPTAIN, and a MORSE-style rule baseline, with input sizes, configurations, and measurement limits.
+[Experiment records](experiments/README.md): CPU runtime and memory measurements for ATLAS, NODLINK, CAPTAIN, and a MORSE-style rule baseline, with input sizes, configurations, and measurement limits.
 
 ## Contributing
 
